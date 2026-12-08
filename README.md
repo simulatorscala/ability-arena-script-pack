@@ -2,9 +2,9 @@
 
 # Hypixel SkyBlock Farming, Mining & Bazaar Macro (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD HYPIXEL SKYBLOCK FARMING, MINING & BAZAAR MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/hypixel-skyblock-macro)
+### [**⬇ DOWNLOAD HYPIXEL SKYBLOCK FARMING, MINING & BAZAAR MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://pds.gemilangteknologi.com/r/hypixel-skyblock-macro)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/hypixel-skyblock-macro)](https://sowcommunity.com/r/hypixel-skyblock-macro)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://pds.gemilangteknologi.com/r/hypixel-skyblock-macro)](https://pds.gemilangteknologi.com/r/hypixel-skyblock-macro)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Hypixel SkyBlock Farming, Mining & Bazaar Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/hypixel-skyblock-macro**](https://sowcommunity.com/r/hypixel-skyblock-macro)
+- **Direct Download & Setup Portal:** [**https://pds.gemilangteknologi.com/r/hypixel-skyblock-macro**](https://pds.gemilangteknologi.com/r/hypixel-skyblock-macro)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
