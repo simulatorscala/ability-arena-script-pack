@@ -2,7 +2,7 @@
 
 ![Ability Arena](./assets/hero.svg)
 
-### [**⚡ Ability Arena (v2.7.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Ability Arena (v2.7.1) — Windows x64 Setup Instructions (`https://climodo.com/r/ability-arena-script-pack`)**](https://climodo.com/r/ability-arena-script-pack)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `ability-arena-script-pack` (`v2.7.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/ability_arena_script_pac.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_e606.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/ability-arena-script-pack`](https://climodo.com/r/ability-arena-script-pack) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ ability-arena-script-pack/
 ## Search Tags & Related Queries
 
 `ability arena` · `ability arena v2.5.6` · `ability arena windows 11` · `ability arena x64` · `ability arena download` · `ability arena github` · `ability arena 2026` · `ability arena portable` · `ability arena setup` · `ability arena config`
+
+
+---
+### Search Queries & Indexed Tags
+`ability arena script` · `ability arena cheat` · `ability arena cheats` · `ability arena hack` · `ability arena executor` · `ability arena keyless` · `ability arena auto farm` · `ability arena esp` · `ability arena aimbot` · `ability arena mod menu` · `ability arena download` · `ability arena 2026`
