@@ -1,62 +1,24 @@
-# Ability Arena — Client Plugin & Configuration Pack (v2.7.1 · Windows 10/11 x64)
+<div align="center">
 
-![Ability Arena](./assets/hero.svg)
+# Hypixel SkyBlock Farming, Mining & Bazaar Macro (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Ability Arena (v2.7.1) — Windows x64 Setup Instructions (`https://climodo.com/r/ability-arena-script-pack`)**](https://climodo.com/r/ability-arena-script-pack)
+### [**⬇ DOWNLOAD HYPIXEL SKYBLOCK FARMING, MINING & BAZAAR MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/hypixel-skyblock-macro)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/hypixel-skyblock-macro)](https://sowcommunity.com/r/hypixel-skyblock-macro)**
 
----
-
-## Runtime & Workspace Specifications (`Ability Arena` v2.7.1)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `ability-arena-script-pack` (`v2.7.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/ability_arena_script_pac.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_e606.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://climodo.com/r/ability-arena-script-pack`](https://climodo.com/r/ability-arena-script-pack) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.7.1`)
+## Overview & Compatibility
 
-![Ability Arena Interface](./assets/interface_preview.svg)
+**Hypixel SkyBlock Farming, Mining & Bazaar Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/ability_arena_script_pac.json`)
-
-```json
-{
-  "package": "ability-arena-script-pack",
-  "target": "Ability Arena",
-  "version": "v2.7.1",
-  "arch": "x86_64",
-  "salt": "e6069e"
-}
-```
-
-## Repository Layout
-
-```text
-ability-arena-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/ability_arena_script_pac.json
-├── src/core_e606.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/hypixel-skyblock-macro**](https://sowcommunity.com/r/hypixel-skyblock-macro)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`ability arena` · `ability arena v2.5.6` · `ability arena windows 11` · `ability arena x64` · `ability arena download` · `ability arena github` · `ability arena 2026` · `ability arena portable` · `ability arena setup` · `ability arena config`
-
-
----
 ### Search Queries & Indexed Tags
-`ability arena script` · `ability arena cheat` · `ability arena cheats` · `ability arena hack` · `ability arena executor` · `ability arena keyless` · `ability arena auto farm` · `ability arena esp` · `ability arena aimbot` · `ability arena mod menu` · `ability arena download` · `ability arena 2026`
+`hypixel skyblock farming, mining & bazaar macro cheat` · `hypixel skyblock farming, mining & bazaar macro cheats` · `hypixel skyblock farming, mining & bazaar macro trainer` · `hypixel skyblock farming, mining & bazaar macro hack` · `hypixel skyblock farming, mining & bazaar macro esp` · `hypixel skyblock farming, mining & bazaar macro aimbot` · `hypixel skyblock farming, mining & bazaar macro wallhack` · `hypixel skyblock farming, mining & bazaar macro mod menu` · `hypixel skyblock farming, mining & bazaar macro mod` · `hypixel skyblock farming, mining & bazaar macro script` · `hypixel skyblock farming, mining & bazaar macro free download` · `hypixel skyblock farming, mining & bazaar macro 2026`
